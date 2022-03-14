@@ -1,1 +1,1 @@
-Projeto de locação de serviços a distancia 
+Projeto de locação de serviços digitais 
